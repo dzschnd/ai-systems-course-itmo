@@ -1,0 +1,507 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/"
+     xml:base="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:untitled-ontology-3="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3">
+        <rdfs:comment>lab1 ontology: the binding of isaac</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#affectsStat -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#affectsStat">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasItem -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasItem">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#damageEffect -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#damageEffect">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasDamage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasDamage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasHealth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasHealth">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasLuck -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasLuck">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasSpeed -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasSpeed">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#healthEffect -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#healthEffect">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#luckEffect -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#luckEffect">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#speedEffect -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#speedEffect">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Azazel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Azazel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.25</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.25</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Breakfast -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Breakfast">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Health"/>
+        <untitled-ontology-3:healthEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:healthEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Cain -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Cain">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasItem rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#LuckyFoot"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.2</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.3</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Eve -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Eve">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.625</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.23</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#GlassEye -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#GlassEye">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Luck"/>
+        <untitled-ontology-3:damageEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.75</untitled-ontology-3:damageEffect>
+        <untitled-ontology-3:luckEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:luckEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Health -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Health">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Isaac -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Isaac">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasItem rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Breakfast"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.5</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Judas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Judas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.725</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Luck -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Luck">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#LuckyFoot -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#LuckyFoot">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Luck"/>
+        <untitled-ontology-3:luckEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:luckEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Magdalene -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Magdalene">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.5</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.85</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#MagicMushroom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#MagicMushroom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Health"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Speed"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.5</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:healthEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:healthEffect>
+        <untitled-ontology-3:speedEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</untitled-ontology-3:speedEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Samson -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Samson">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+        <untitled-ontology-3:hasDamage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.5</untitled-ontology-3:hasDamage>
+        <untitled-ontology-3:hasHealth rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</untitled-ontology-3:hasHealth>
+        <untitled-ontology-3:hasLuck rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</untitled-ontology-3:hasLuck>
+        <untitled-ontology-3:hasSpeed rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.1</untitled-ontology-3:hasSpeed>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Speed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Speed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stat"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stigmata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Stigmata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Health"/>
+        <untitled-ontology-3:damageEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</untitled-ontology-3:damageEffect>
+        <untitled-ontology-3:healthEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:healthEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Synthoil -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Synthoil">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage"/>
+        <untitled-ontology-3:damageEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:damageEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#TheMark -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#TheMark">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Damage"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Speed"/>
+        <untitled-ontology-3:damageEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</untitled-ontology-3:damageEffect>
+        <untitled-ontology-3:speedEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</untitled-ontology-3:speedEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#WoodenSpoon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#WoodenSpoon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Item"/>
+        <untitled-ontology-3:affectsStat rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Speed"/>
+        <untitled-ontology-3:speedEffect rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.3</untitled-ontology-3:speedEffect>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/h">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/newH">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>Breakfast increments Health stat by 1</rdfs:comment>
+        <rdfs:label>ItemEffectBreakfast</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Character"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasItem"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#Breakfast"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasHealth"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/c"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/h"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#add"/>
+                                                <swrl:arguments>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/newH"/>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                <rdf:first rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/h"/>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</rdf:first>
+                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </swrl:arguments>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3#hasHealth"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/c"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/user/ontologies/2024/8/untitled-ontology-3/newH"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

@@ -1,0 +1,47 @@
+item(magic_mushroom).
+character(vasiliy).
+
+base_speed(Character, Speed), Speed < 1.
+(base_damage(Character, Damage), Damage > 4) ; (base_health(Character, Health), Health > 3).
+\+ has_red_heart_health(azazel).
+
+base_damage(judas, Damage).
+base_luck(cain, Luck).
+item_effect(magic_mushroom,Stat,Effect).
+item_effect(Item,health,_).
+
+new_speed(cain,wooden_spoon,NewSpeed).
+new_damage(eve,synthoil,NewDamage).
+new_luck(azazel, stigmata, NewLuck).
+compare_health_after_effect(judas, eve, breakfast, Result).
+compare_health_after_effect(isaac, samson, the_mark, Result).
+
+________________________________________________________________________
+
+SELECT ?character 
+WHERE {
+    ?character a ex:Character .
+}
+LIMIT 4
+
+SELECT ?character ?health
+WHERE {
+    ?character a ex:Character .
+    ?character ex:hasHealth ?health .
+    FILTER(?health > 3).
+}
+
+SELECT ?item 
+WHERE {
+    ?item a ex:Item .
+    ?item ex:affectsStat ex:Speed .
+    ?item ex:affectsStat ex:Damage
+}
+
+SELECT ?item ?effect
+WHERE {
+    ?item a ex:Item .
+    ?item ex:affectsStat ex:Damage.
+    ?item ex:damageEffect ?effect.
+    FILTER(?effect > 0.5)
+}
